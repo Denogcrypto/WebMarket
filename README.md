@@ -2,6 +2,10 @@
 
 Marketplace completo con FastAPI + React TypeScript. Comprá, vendé y gestioná productos desde un panel de vendedor.
 
+## Autor
+
+**Denogcrypto** · [github.com/Denogcrypto](https://github.com/Denogcrypto)
+
 ## Stack
 
 **Backend:** Python · FastAPI · Uvicorn · Pydantic v2 · JSON Storage  
