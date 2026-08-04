@@ -43,8 +43,28 @@ WebMarket/
 
 ## Levantar la app
 
-### Backend
+### Opción 1 — Script automático (recomendado)
 
+Levanta el backend y el frontend con un solo comando.
+
+**Linux / Mac**
+```bash
+./start.sh
+```
+
+**Windows**
+```bat
+start.bat
+```
+
+> La primera vez instala el entorno virtual de Python y los paquetes de npm automáticamente.  
+> En Linux/Mac, `Ctrl+C` detiene ambos servidores. En Windows, cerrá las dos ventanas que se abren.
+
+---
+
+### Opción 2 — Manual (dos terminales)
+
+**Terminal 1 — Backend**
 ```bash
 cd backend
 python -m venv venv
@@ -54,8 +74,7 @@ python -m uvicorn main:app --reload
 # → http://localhost:8000
 ```
 
-### Frontend
-
+**Terminal 2 — Frontend**
 ```bash
 cd frontend
 npm install
